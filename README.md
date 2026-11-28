@@ -16,5 +16,5 @@ Futuro estudiante de Informática enfocado en probar aplicaciones de Inteligenci
 
 ## 📂 Mis Pruebas y Reportes Destacados
 
-* [Reporte de prueba: Evaluación de Chatbot de IA](./chatIA-test.md) — Análisis de seguimiento de restricciones, manejo de ambigüedad y precisión de respuestas en español.
+* [Reporte de prueba: Evaluación de Chatbot de IA](./evaluacion-chatbot-ia.md) — Análisis de seguimiento de restricciones, manejo de ambigüedad y precisión de respuestas en español.
 * [Auditoría de Usabilidad Web — Sauce Demo](./bugs-web.md) — Detección y reporte paso a paso de fallos funcionales, problemas de interfaz y sobrescritura en formularios.
