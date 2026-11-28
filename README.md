@@ -14,6 +14,7 @@ Futuro estudiante de Informática enfocado en probar aplicaciones de Inteligenci
 - **QA Manual (Control de Calidad):** Revisión de apps y sitios web para encontrar fallos visuales o de navegación.
 - **Organización de Datos:** Limpieza y estructuración de planillas en Excel / Google Sheets.
 
-### 📂 Mis Pruebas y Reportes Destacados
-- **[Reporte de prueba: Evaluación de Chatbot de IA]** ** — Análisis de precisión de respuestas, manejo de contexto y oportunidades de mejora.
-- **[Auditoría de Usabilidad Web]** * — Detección y reporte paso a paso de errores visuales y enlaces rotos.
+## 📂 Mis Pruebas y Reportes Destacados
+
+* [Reporte de prueba: Evaluación de Chatbot de IA](./chatIA-test.md) — Análisis de seguimiento de restricciones, manejo de ambigüedad y precisión de respuestas en español.
+* [Auditoría de Usabilidad Web — Sauce Demo](./bugs-web.md) — Detección y reporte paso a paso de fallos funcionales, problemas de interfaz y sobrescritura en formularios.
