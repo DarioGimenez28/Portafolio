@@ -23,8 +23,6 @@
 
 <img width="582" height="270" alt="bug2" src="https://github.com/user-attachments/assets/4efd3813-6ddd-402b-b809-4ffe7090ba63" />
 
-<img width="553" height="271" alt="bug3" src="https://github.com/user-attachments/assets/ad72daab-1d18-4f5c-a1f6-b77cfed5a445" />
-
 - **Sugerencia:** Corregir los eventos de clic de los botones del inventario, asignar las rutas de imagen correspondientes a cada ID de producto y limpiar los textos antes de mostrarlos en pantalla.
 
 ---
