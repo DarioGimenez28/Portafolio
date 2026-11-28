@@ -15,6 +15,5 @@ Futuro estudiante de Informática enfocado en probar aplicaciones de Inteligenci
 - **Organización de Datos:** Limpieza y estructuración de planillas en Excel / Google Sheets.
 
 ### 📂 Mis Pruebas y Reportes Destacados
-*Próximamente iré subiendo aquí mis análisis:*
-- **[Reporte de prueba: Evaluación de Chatbot de IA]** *(En progreso)* — Análisis de precisión de respuestas, manejo de contexto y oportunidades de mejora.
-- **[Auditoría de Usabilidad Web]** *(En progreso)* — Detección y reporte paso a paso de errores visuales y enlaces rotos.
+- **[Reporte de prueba: Evaluación de Chatbot de IA]** ** — Análisis de precisión de respuestas, manejo de contexto y oportunidades de mejora.
+- **[Auditoría de Usabilidad Web]** * — Detección y reporte paso a paso de errores visuales y enlaces rotos.
